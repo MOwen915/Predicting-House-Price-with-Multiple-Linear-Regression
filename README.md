@@ -1,2 +1,2 @@
-# Predicting-House-Price-with-Multiple-Linear-Regression
-Create a Multiple Linear Regression (MLR) model to predict the Price of a house based on various features such as Square Feet, Number of Bedrooms, Number of Bathrooms, and other factors.
+# Exploring and Analyzing Data with Pandas
+In this mission, perform Exploratory Data Analysis (EDA) and basic data manipulation using Pandas. You will work with a dataset that includes information about employees and apply various data transformation techniques, including handling missing values, filtering, and performing basic data analysis.
